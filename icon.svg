@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<rect width="192" height="192" rx="45" fill="#13384b"/>
+<rect x="18" y="18" width="156" height="156" rx="32" fill="#1b5460" stroke="#d9c081" stroke-width="2"/>
+<text x="96" y="113" text-anchor="middle" font-family="Arial,sans-serif" font-size="66" font-weight="bold" fill="#f5cd81">EN</text>
+<path d="M53 132 H139" stroke="#f5cd81" stroke-width="5" stroke-linecap="round"/>
+</svg>

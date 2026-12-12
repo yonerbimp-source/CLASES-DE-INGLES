@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#132f43"><meta name="description" content="Curso de inglés con 40 lecciones, libro digital, escenas animadas, voces Wikimedia Commons y 400 ejercicios escritos autocorregibles.">
+<title>Inglés paso a paso — Libro completo</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<script defer src="content.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div class="site-shell">
+<header class="site-header">
+  <a class="brand" href="#inicio" id="brand"><span class="brand-icon">EN</span><span class="brand-txt"><strong>INGLÉS PASO A PASO</strong><small>Libro digital interactivo · Edición completa</small></span></a>
+  <div class="header-right"><span class="header-note"><span class="dot"></span> 40 lecciones</span><a class="header-link" href="Libro_completo.pdf" target="_blank" rel="noopener">Libro PDF ↗</a></div>
+</header>
+<section class="hero" id="inicio">
+  <div class="hero-main"><div class="eyebrow">DE CERO A CONVERSACIONES PRÁCTICAS · A1 — INTRODUCCIÓN A A2</div><h1>Aprende inglés <em>paso a paso.</em></h1><p>Lee cada lección, mira su escena animada, escucha y escribe. Una actividad a la vez, con corrección automática y trofeos al aprobar.</p><div class="hero-tags"><span>📖 40 lecciones</span><span>🎬 40 escenas animadas</span><span>✍️ 400 ejercicios</span></div></div>
+  <div class="progress-panel"><span class="progress-title">Tu avance</span><strong id="progressPercent">0%</strong><div class="meter" aria-label="Progreso del libro"><span id="overallBar"></span></div><small id="progressCaption">0 de 400 ejercicios aprobados</small><div class="progress-trophies" id="trophyCount">🏆 0 lecciones aprobadas</div></div>
+</section>
+<div class="main-layout">
+  <aside class="sidebar" aria-label="Índice de lecciones">
+   <div class="sidebar-head"><div><strong>Índice del libro</strong><small>8 unidades · 40 lecciones</small></div><span class="book-icon">📚</span></div>
+   <label class="search-label" for="lessonSearch">Buscar una lección</label><input id="lessonSearch" class="lesson-search" type="search" placeholder="Ej.: familia, pasado, comida…" autocomplete="off">
+   <div class="lesson-list" id="lessonList"></div>
+  </aside>
+  <main class="learning-area" id="learningArea">
+   <div class="lesson-header"><div><div class="lesson-kicker" id="lessonTag">LECCIÓN 01</div><h2 id="lessonTitle">Saludos y presentaciones</h2><p id="lessonSubtitle">Primeros encuentros</p></div><div class="lesson-trophy" id="lessonTrophy" hidden title="Lección aprobada">🏆<span>APROBADA</span></div></div>
+   <div class="tabs" id="tabs" role="tablist" aria-label="Contenido de la lección"><button class="tab active" type="button" data-tab="learn" role="tab" aria-selected="true">📖 Libro</button><button class="tab" type="button" data-tab="video" role="tab" aria-selected="false">🎬 Video animado</button><button class="tab" type="button" data-tab="practice" role="tab" aria-selected="false">✍️ Cuaderno</button></div>
+   <div id="content" aria-live="polite"></div>
+   <div class="lesson-bottom-nav"><button id="prevLesson" type="button" class="outline-btn">← Lección anterior</button><span id="bottomPage">01 / 40</span><button id="nextLesson" type="button" class="primary-btn">Siguiente lección →</button></div>
+  </main>
+</div>
+<footer class="site-footer"><strong>INGLÉS PASO A PASO</strong><p>Libro didáctico original. Las grabaciones humanas se enlazan a Wikimedia Commons y conservan atribución individual. Cuando falta un audio humano, la narración del dispositivo es opcional; su calidad depende del navegador.</p><button type="button" class="text-btn" id="resetProgress">Reiniciar mi progreso</button><span>Hecho con dedicación para aprender un paso a la vez. ✨</span></footer>
+</div>
+</body></html>
