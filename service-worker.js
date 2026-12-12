@@ -1,4 +1,4 @@
-const CACHE='ingles-paso-a-paso-completo-v1';
+const CACHE='ingles-paso-a-paso-gramatica-v2';
 const LOCAL=['./','./index.html','./styles.css','./content.js','./app.js','./icon.svg','./manifest.webmanifest','./libro_para_imprimir.html','./Libro_completo.pdf','./Cuaderno_completo.pdf'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(LOCAL)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE).map(x=>caches.delete(x)))));self.clients.claim()});

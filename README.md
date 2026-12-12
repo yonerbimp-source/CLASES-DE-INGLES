@@ -36,3 +36,9 @@ Los clips de voz son de distintos autores y licencias. Consulta `CREDITOS_MULTIM
 Las respuestas de los ejercicios aceptan la respuesta modelo y contracciones frecuentes, pero el corrector no es un evaluador semántico; puede rechazar otras traducciones gramaticalmente válidas.
 
 Para un lanzamiento comercial o distribución externa, revisa nuevamente las licencias por archivo y comprueba que cada URL de audio sigue activa.
+
+## Gramática explicada a fondo (edición diciembre 2026)
+
+Las 40 lecciones añaden: cuándo y por qué usar la gramática, construcción de oraciones, análisis palabra por palabra de un ejemplo, comparaciones y errores típicos. Todo aparece en la sección **Libro** de la app y en **Libro_completo.pdf**. El cuaderno conserva sus 400 ejercicios, progreso y trofeos. También se mantienen las 40 escenas animadas y créditos multimedia existentes.
+
+Publicación: extrae el ZIP en la raíz del repositorio de GitHub Pages. La versión autónoma `abrir_sin_instalar.html` puede abrirse en un navegador, pero los enlaces al PDF funcionan mejor con todos los archivos juntos. Audio humano alojado en Wikimedia Commons: requiere Internet; TTS depende del dispositivo.
